@@ -1,6 +1,6 @@
 # hi, i'm Sohan 
 
-4th year CS @ Wilfrid Laurier · Prev SWE Intern @ RBC
+4th year CS @ Wilfrid Laurier · SWE @ TD
 
 ---
 
